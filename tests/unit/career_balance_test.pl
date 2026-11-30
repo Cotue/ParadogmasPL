@@ -1,4 +1,4 @@
-:- use_module(library(plunit)).
+﻿:- use_module(library(plunit)).
 
 :- begin_tests(career_balance).
 
@@ -12,7 +12,7 @@
 
 preparar_politica :-
     cargar_politica(
-        'data/policy/politica.pl'
+        'tests/fixtures/policy/politica_balance_base.pl'
     ).
 preparar_politica_alternativa :-
     cargar_politica(
@@ -22,7 +22,7 @@ preparar_politica_alternativa :-
 
 restaurar_politica :-
     cargar_politica(
-        'data/policy/politica.pl'
+        'tests/fixtures/policy/politica_balance_base.pl'
     ).
 preparar_politica_decimal :-
     cargar_politica(
